@@ -1,13 +1,5 @@
 <div align="center">
 
-![App Icon][app-icon]
-
-<h1 style="border-bottom: none">
-    <b><a href="#">Cheat Sheets</a></b>
-</h1>
-
-**`Cheat-Sheets`** Your go-to reference developer guide for learning `Python`, `Rust`, `Swift`, `JavaScript`, `Kotlin`, `Go`, `Git`, and more!
-
 ![Made-with-flutter](https://img.shields.io/badge/Made%20with-Flutter-orange)
 [![Cheat Sheet | Docs](https://github.com/ivansaul/cheat-sheets-doc/actions/workflows/docs.yaml/badge.svg)](https://github.com/ivansaul/cheat-sheets-doc/actions/workflows/docs.yaml)
 ![GitHub repo size](https://img.shields.io/github/repo-size/ivansaul/cheat-sheets)
